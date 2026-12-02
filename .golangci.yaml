@@ -1,5 +1,8 @@
 version: "2"
 linters:
+  exclusions:
+    paths:
+      - app/ui/app/node_modules/.*
   enable:
     - asasalint
     - bidichk
@@ -61,6 +64,9 @@ severity:
         - intrange
       severity: info
 formatters:
+  exclusions:
+    paths:
+      - app/ui/app/node_modules/.*
   enable:
     - gofmt
     - gofumpt
